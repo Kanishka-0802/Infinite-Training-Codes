@@ -1,0 +1,6 @@
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\Remotingtrn\bin\Debug\Remotingtrn.dll
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\Remotingtrn\bin\Debug\Remotingtrn.pdb
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\Remotingtrn\obj\Debug\Remotingtrn.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\Remotingtrn\obj\Debug\Remotingtrn.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\Remotingtrn\obj\Debug\Remotingtrn.dll
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\Remotingtrn\obj\Debug\Remotingtrn.pdb

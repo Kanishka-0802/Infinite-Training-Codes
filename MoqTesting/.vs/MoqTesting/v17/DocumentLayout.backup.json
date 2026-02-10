@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|c:\\users\\kanishkac\\desktop\\assignments\\moqtesting\\moqtesting\\class8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|solutionrelative:moqtesting\\class8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|c:\\users\\kanishkac\\desktop\\assignments\\moqtesting\\moqtesting\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|solutionrelative:moqtesting\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|c:\\users\\kanishkac\\desktop\\assignments\\moqtesting\\moqtesting\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|solutionrelative:moqtesting\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|c:\\users\\kanishkac\\desktop\\assignments\\moqtesting\\moqtesting\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|solutionrelative:moqtesting\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|c:\\users\\kanishkac\\desktop\\assignments\\moqtesting\\moqtesting\\class4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|solutionrelative:moqtesting\\class4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|c:\\users\\kanishkac\\desktop\\assignments\\moqtesting\\moqtesting\\class5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|solutionrelative:moqtesting\\class5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|c:\\users\\kanishkac\\desktop\\assignments\\moqtesting\\moqtesting\\class6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|solutionrelative:moqtesting\\class6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|c:\\users\\kanishkac\\desktop\\assignments\\moqtesting\\moqtesting\\class7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|solutionrelative:moqtesting\\class7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|c:\\users\\kanishkac\\desktop\\assignments\\moqtesting\\moqtesting\\class9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}|MoqTesting\\MoqTesting.csproj|solutionrelative:moqtesting\\class9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class9.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class9.cs",
+              "RelativeDocumentMoniker": "MoqTesting\\Class9.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class9.cs",
+              "RelativeToolTip": "MoqTesting\\Class9.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:57:17.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class8.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class8.cs",
+              "RelativeDocumentMoniker": "MoqTesting\\Class8.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class8.cs",
+              "RelativeToolTip": "MoqTesting\\Class8.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:54:01.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Class7.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class7.cs",
+              "RelativeDocumentMoniker": "MoqTesting\\Class7.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class7.cs",
+              "RelativeToolTip": "MoqTesting\\Class7.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:50:32.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Class6.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class6.cs",
+              "RelativeDocumentMoniker": "MoqTesting\\Class6.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class6.cs",
+              "RelativeToolTip": "MoqTesting\\Class6.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:47:09.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class5.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class5.cs",
+              "RelativeDocumentMoniker": "MoqTesting\\Class5.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class5.cs",
+              "RelativeToolTip": "MoqTesting\\Class5.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:44:20.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class4.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class4.cs",
+              "RelativeDocumentMoniker": "MoqTesting\\Class4.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class4.cs",
+              "RelativeToolTip": "MoqTesting\\Class4.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswBwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:42:28.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class3.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class3.cs",
+              "RelativeDocumentMoniker": "MoqTesting\\Class3.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class3.cs",
+              "RelativeToolTip": "MoqTesting\\Class3.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:32:21.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class2.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class2.cs",
+              "RelativeDocumentMoniker": "MoqTesting\\Class2.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\Class2.cs",
+              "RelativeToolTip": "MoqTesting\\Class2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:28:40.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "MoqTesting\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MoqTesting\\MoqTesting\\UnitTest1.cs",
+              "RelativeToolTip": "MoqTesting\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T13:16:34.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

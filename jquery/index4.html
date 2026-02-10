@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task6andtask7</title>
+    <script src="jquery.js"></script>
+</head>
+<style>
+    button{
+    margin: 30px;
+    padding: 10px 30px;
+    color:white;
+    background-color: green;
+    border: none;
+    border-radius: 20px;
+   }
+</style>
+<body>
+    <!-- 6. Create a jquery program to change the textbox backgroundcolor, 
+bordercolor when focus is  on any textbox  -->
+<h1> Enter Your Details</h1>
+
+<label for="text1">Enter Name : </label><br>
+<input type="text" class="t1"><br>
+<label for="text2">Enter Location : </label><br>
+<input type="text" class="t1"><br>
+<label for="text3">Enter Age : </label><br>
+<input type="number" class="t1"><br>
+
+<button id="button1">Click</button>
+
+<!-- 7. Create a any  jquery program to show mouseover and mouseevent  -->
+
+<h2>Mouseover & Mouseout </h2> 
+<div id="box">Hover over me!</div>
+
+<script>
+    $(".t1").focus(function(){ 
+    $(this).css({ "background-color": "lightblue", "border-color": "blue" });
+     }); 
+    $(".t1").blur(function(){ 
+    $(this).css({ "background-color": "white", "border-color": "gray" }); });
+
+
+
+    $("#box").mouseover(function(){
+        $("#box").css("background-color","blue").text("Mouse is over me!");
+    });
+        $("#box").mouseout(function(){
+        $("#box").css("background-color","green").text("Hover over me!");
+ });
+</script>
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task2and3</title>
+    <script src="jquery.js"></script>
+    <style>
+    button{
+    margin: 60px;
+    padding: 10px 30px;
+    color:white;
+    background-color: green;
+    border: none;
+    border-radius: 20px;
+   }
+    </style>
+</head>
+<body>
+    <h1>Hide</h1>
+    <div id ="content">
+        Jquery - powerful Javascript Library!!!!
+
+    </div>
+    <button id ="button1">Click</button>
+
+    <h1>Change Image </h1>
+
+    <div>
+        <img id="image1" src="https://th.bing.com/th/id/OIP.AgLP0bDqiYF_iFVvRPYqSQHaEo?w=160&h=108&c=7&qlt=90&bgcl=977008&r=0&o=6&cb=ucfimg1&dpr=1.5&pid=13.1&ucfimg=1" alt="img1"  width="200" height="200">
+    </div>    
+    <button id ="button2">Change Image</button>
+    
+
+    <!-- 2.  Create a jquery program to hide the div element when div tag is clicked.  -->
+     <script>
+        
+        $("#button1").click(function(){
+            $("#content").hide(2000)
+        });
+
+
+//           <!-- 3. Create a jquery program to change the image when button is clicked. 
+// Hint : 
+// $('#imageid').attr('src', 'hello.png');  -->
+
+
+
+$("#button2").click(function() {
+    $("#image1").attr("src","https://wallpaperbat.com/img/433306-cute-dogs-and-puppies-wallpaper.jpg");
+    
+});
+
+
+
+     </script>
+</body>
+</html>

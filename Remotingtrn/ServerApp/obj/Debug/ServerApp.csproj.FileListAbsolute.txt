@@ -1,0 +1,13 @@
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\ServerApp\bin\Debug\ServerApp.exe.config
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\ServerApp\bin\Debug\ServerApp.exe
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\ServerApp\bin\Debug\ServerApp.pdb
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\ServerApp\obj\Debug\ServerApp.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\ServerApp\obj\Debug\ServerApp.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\ServerApp\obj\Debug\ServerApp.exe
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\ServerApp\obj\Debug\ServerApp.pdb
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\ServerApp\obj\Debug\ServerApp.exe.config
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\ServerApp\bin\Debug\Remotelib.dll
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\ServerApp\bin\Debug\Remotingtrn.dll
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\ServerApp\bin\Debug\Remotelib.pdb
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\ServerApp\bin\Debug\Remotingtrn.pdb
+C:\Users\kanishkac\Desktop\Assignments\Remotingtrn\ServerApp\obj\Debug\ServerApp.csproj.Up2Date

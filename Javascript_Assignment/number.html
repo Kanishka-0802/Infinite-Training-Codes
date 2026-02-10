@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        text-align: center;
+    }
+     button 
+     { 
+      margin: 5px; 
+      padding: 5px; 
+      text-align: center;
+      background-color: green;
+      border: none;
+      padding-left:20px;
+      padding-right: 20px;
+
+      } 
+      input{
+        width: 400px;
+      }
+      #out 
+      {
+         margin-top: 10px;
+         margin-left: 400px; 
+         border: 3px solid #000; 
+         padding: 80px; 
+         width: 300px;
+    }
+</style>
+<body>
+    <!-- 4. Develop a code to accept number and name from the user using 2 textboxes. 
+Display your name inside div tag as much as time the given number Eg: If user 
+enters 3, then display your name in div tag for 3 times  -->
+
+  <h1>Enter  Number & Name </h1>
+<label for="num">Number: </label> 
+<input type="number" id="number"><br><br> 
+<label for="name">Name: </label> 
+<input type="text" id="name"><br><br>
+<button onclick="display()">Click</button>
+<div id="out">Result will appear here</div>
+
+<script>
+function display() {
+ 
+      var num =  parseInt(document.getElementById("number").value);
+      var name = document.getElementById("name").value;
+      var output = document.getElementById("out");
+      output.innerHTML = "";
+ 
+      for (var i = 0; i < num; i++) {
+        output.innerHTML += name + "<br>";
+      }
+    }
+    </script>
+    
+    
+</body>
+</html>

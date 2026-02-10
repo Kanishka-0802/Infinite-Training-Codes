@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Assignments\\AssignmentDay1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D57BE13E-1278-4B80-95AB-5EE323CE315F}|AssignmentDay1\\AssignmentDay1.csproj|c:\\users\\kanishkac\\desktop\\assignments\\assignmentday1\\assignmentday1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57BE13E-1278-4B80-95AB-5EE323CE315F}|AssignmentDay1\\AssignmentDay1.csproj|solutionrelative:assignmentday1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57BE13E-1278-4B80-95AB-5EE323CE315F}|AssignmentDay1\\AssignmentDay1.csproj|c:\\users\\kanishkac\\desktop\\assignments\\assignmentday1\\assignmentday1\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57BE13E-1278-4B80-95AB-5EE323CE315F}|AssignmentDay1\\AssignmentDay1.csproj|solutionrelative:assignmentday1\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\AssignmentDay1\\AssignmentDay1\\Student.cs",
+              "RelativeDocumentMoniker": "AssignmentDay1\\Student.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\AssignmentDay1\\AssignmentDay1\\Student.cs",
+              "RelativeToolTip": "AssignmentDay1\\Student.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:22:49.982Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\AssignmentDay1\\AssignmentDay1\\Program.cs",
+              "RelativeDocumentMoniker": "AssignmentDay1\\Program.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\AssignmentDay1\\AssignmentDay1\\Program.cs",
+              "RelativeToolTip": "AssignmentDay1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:22:21.462Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

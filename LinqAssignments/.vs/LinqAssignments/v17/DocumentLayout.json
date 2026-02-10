@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Assignments\\LinqAssignments\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F641192E-7B55-4B01-B86C-9C145C2E86AE}|LinqAssignments\\LinqAssignments.csproj|c:\\users\\kanishkac\\desktop\\assignments\\linqassignments\\linqassignments\\linqdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F641192E-7B55-4B01-B86C-9C145C2E86AE}|LinqAssignments\\LinqAssignments.csproj|solutionrelative:linqassignments\\linqdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F641192E-7B55-4B01-B86C-9C145C2E86AE}|LinqAssignments\\LinqAssignments.csproj|C:\\Users\\kanishkac\\Desktop\\Assignments\\LinqAssignments\\linqassignments\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F641192E-7B55-4B01-B86C-9C145C2E86AE}|LinqAssignments\\LinqAssignments.csproj|solutionrelative:linqassignments\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LinqDemo.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\LinqAssignments\\LinqAssignments\\LinqDemo.cs",
+              "RelativeDocumentMoniker": "LinqAssignments\\LinqDemo.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\LinqAssignments\\LinqAssignments\\LinqDemo.cs",
+              "RelativeToolTip": "LinqAssignments\\LinqDemo.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswCgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T11:49:36.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\LinqAssignments\\LinqAssignments\\Program.cs",
+              "RelativeDocumentMoniker": "LinqAssignments\\Program.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\LinqAssignments\\LinqAssignments\\Program.cs",
+              "RelativeToolTip": "LinqAssignments\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T11:49:08.985Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

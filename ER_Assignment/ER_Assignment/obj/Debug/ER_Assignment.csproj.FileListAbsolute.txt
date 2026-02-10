@@ -1,0 +1,13 @@
+C:\Users\kanishkac\Desktop\Assignments\ER_Assignment\ER_Assignment\bin\Debug\ER_Assignment.exe.config
+C:\Users\kanishkac\Desktop\Assignments\ER_Assignment\ER_Assignment\bin\Debug\ER_Assignment.exe
+C:\Users\kanishkac\Desktop\Assignments\ER_Assignment\ER_Assignment\bin\Debug\ER_Assignment.pdb
+C:\Users\kanishkac\Desktop\Assignments\ER_Assignment\ER_Assignment\bin\Debug\EntityFramework.dll
+C:\Users\kanishkac\Desktop\Assignments\ER_Assignment\ER_Assignment\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\kanishkac\Desktop\Assignments\ER_Assignment\ER_Assignment\bin\Debug\EntityFramework.xml
+C:\Users\kanishkac\Desktop\Assignments\ER_Assignment\ER_Assignment\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\kanishkac\Desktop\Assignments\ER_Assignment\ER_Assignment\obj\Debug\ER_Assignment.csproj.AssemblyReference.cache
+C:\Users\kanishkac\Desktop\Assignments\ER_Assignment\ER_Assignment\obj\Debug\ER_Assignment.csproj.CoreCompileInputs.cache
+C:\Users\kanishkac\Desktop\Assignments\ER_Assignment\ER_Assignment\obj\Debug\ER_Assig.BC7149C0.Up2Date
+C:\Users\kanishkac\Desktop\Assignments\ER_Assignment\ER_Assignment\obj\Debug\ER_Assignment.exe
+C:\Users\kanishkac\Desktop\Assignments\ER_Assignment\ER_Assignment\obj\Debug\ER_Assignment.pdb
+C:\Users\kanishkac\Desktop\Assignments\ER_Assignment\ER_Assignment\obj\Debug\ER_Assignment.exe.config

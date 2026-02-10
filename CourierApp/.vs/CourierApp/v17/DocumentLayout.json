@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Assignments\\CourierApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{513E7323-7BFC-4EFF-BA0C-0ED5359D871A}|CourierApp\\CourierApp.csproj|c:\\users\\kanishkac\\desktop\\assignments\\courierapp\\courierapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513E7323-7BFC-4EFF-BA0C-0ED5359D871A}|CourierApp\\CourierApp.csproj|solutionrelative:courierapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{513E7323-7BFC-4EFF-BA0C-0ED5359D871A}|CourierApp\\CourierApp.csproj|C:\\Users\\kanishkac\\Desktop\\Assignments\\CourierApp\\courierapp\\shippingcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{513E7323-7BFC-4EFF-BA0C-0ED5359D871A}|CourierApp\\CourierApp.csproj|solutionrelative:courierapp\\shippingcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShippingCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\CourierApp\\CourierApp\\ShippingCalculator.cs",
+              "RelativeDocumentMoniker": "CourierApp\\ShippingCalculator.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\CourierApp\\CourierApp\\ShippingCalculator.cs",
+              "RelativeToolTip": "CourierApp\\ShippingCalculator.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswAcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T13:10:25.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\CourierApp\\CourierApp\\Program.cs",
+              "RelativeDocumentMoniker": "CourierApp\\Program.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\CourierApp\\CourierApp\\Program.cs",
+              "RelativeToolTip": "CourierApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T10:59:26.838Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

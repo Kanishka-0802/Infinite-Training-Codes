@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task1</title>
+    <script src="jquery.js"></script>
+</head>
+<style>
+    #content1, #content2 { 
+        border: 1px solid #333; 
+        padding: 10px; 
+        margin: 10px; 
+        width: 200px; 
+        min-height: 50px; 
+    }
+   button{
+    margin: 60px;
+    padding: 10px 30px;
+    color:white;
+    background-color: green;
+    border: none;
+    border-radius: 20px;
+   }
+</style>
+<body>
+<!--     
+    1. Write a jquery program to  copy content from one div to other when 
+button is clicked   -->
+
+<h1>Copying content from One div to another</h1>
+
+<div id ="content1">
+    Welcomeeeeee!!! This is Kanishka Chandran
+
+</div>
+
+<div id = "content2">
+
+</div>
+
+<button id ="button">Click</button>
+
+<script>
+    
+        $("#button").click(function(){
+            var  ob = $("#content1").text();
+            $("#content2").text(ob);
+        });
+      
+</script>
+</body>
+
+</html>

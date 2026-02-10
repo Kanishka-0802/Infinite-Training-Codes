@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validate Page</title>
+</head>
+<body>
+
+    <!-- 2. Develop a code to validate username and password,
+     
+    
+a. Username should be admin password should in india 
+
+b. change the colour of textbox to red if entered details is wrong and also display error 
+message in alertbox 
+
+c. if the user entered valid details navigate to home.html page 
+Hint use window.location=”home.html” 
+
+     -->
+
+     <h1>Validate Username & Password</h1><br>
+     
+     <label  for ="name" >Username : </label><br>
+     <input type="name"  id="name" name ="name"><br>
+     <label  for ="password" >Password: </label><br>
+     <input type="password" id="password" name ="password"><br><br>
+        
+   
+
+     <button onclick="validate()">Button</button>
+     <script>
+        function validate(){
+            var n = document.getElementById("name").value;
+            var p = document.getElementById("password").value;
+
+            if(n=="admin" && p=="india"){
+                window.location="home.html";
+            }
+            else{
+                document.getElementById("name").style.backgroundColor="Red";
+                document.getElementById("password").style.backgroundColor="Red";
+                alert("Invalid Username & Password");
+            }
+        }
+     </script>
+</body>
+</html>

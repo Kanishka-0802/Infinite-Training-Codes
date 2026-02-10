@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom and Events</title>
+</head>
+<body>
+   
+<h1>Change the color of Div Section</h1>
+<select id="col" onchange="getdata()">
+<option>Blue</option>
+<option>Violet</option>
+<option>Red</option>
+<option>green</option>
+<option>yellow</option>
+</select>
+<div id ="selectcolor">
+    select color
+</div>
+    <script>
+
+        // 1. Develop a code to change the color of div tag based on color selected from drop down 
+// list 
+          function getdata(){
+            var colors= document.getElementById("col").value;
+            document.getElementById("selectcolor").style.backgroundColor=colors;
+
+          }
+       
+    </script>
+    
+</body>
+</html>

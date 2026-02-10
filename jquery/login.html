@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task5</title>
+    <script src="jquery.js"></script>
+    <style>
+    button{
+    margin: 30px;
+    padding: 10px 30px;
+    color:white;
+    background-color: green;
+    border: none;
+    border-radius: 20px;
+   }
+    </style>
+</head>
+<body>
+    <!-- 5. Create a login screen to validate username and password using jquery  -->
+
+    <h1>LOGIN</h1>
+
+<label for="username">Enter UserName : </label><br>
+<input type="text" id="username"><br> 
+<label for="password">Enter Password : </label><br> 
+<input type="password" id="password"><br><br> 
+<button id="button1">Login</button>
+
+
+<p id="message"></p>
+<script>
+    $("#button1").click(function(){
+        var name = $("#username").val();
+        var pass = $("#password").val();
+
+        if(name==="kanishka" && pass==="12345678"){
+           alert("Login successful");
+        }
+        else{
+              alert("Login Failed.Invalid");
+        }
+    });
+
+</script>
+    
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmployeePage</title>
+</head>
+<style>
+    table { 
+        border-collapse: collapse; 
+        width: 50%;
+        margin: 20px auto;
+    }
+    th, td { 
+    border: 1px solid #333; 
+    padding: 8px; 
+    text-align: center; 
+} 
+    th
+ {
+    background-color: #eee; 
+} 
+    img 
+    { 
+    width: 80px; 
+    height: auto; 
+}
+button 
+{ 
+    display: block; 
+    margin: 10px auto; 
+    padding: 4px 30px; 
+    font-size: 12px;
+    background-color: green;
+    color: white;
+    font-weight: 30px;
+
+
+
+}
+
+h1{
+    text-align: center;
+}
+    
+</style>
+<body>
+    
+
+    <h1>Hide & Show </h1>
+
+    <!-- Create toggle button (hide/show) hide and show image when button is clicked -->
+
+    <table>
+        <tr>
+            <th>DogPhoto</th>
+             <th>DogName</th>
+        </tr>
+        <tr>
+            <td>
+            <img src ="https://th.bing.com/th/id/OIP.HSGVjJpT16P1k_U9zRP04gHaLH?w=126&h=108&c=7&qlt=90&bgcl=0e34a7&r=0&o=6&cb=ucfimg1&dpr=1.5&pid=13.1&ucfimg=1" alt="img1">
+        </td>
+        <td>Oogg</td>
+        </tr>
+
+         <tr>
+            <td>
+            <img src ="https://th.bing.com/th/id/OIP.ACwdy8jF70SlSadXcTQ5ZgHaKY?w=135&h=108&c=7&qlt=90&bgcl=1b3b03&r=0&o=6&cb=ucfimg1&dpr=1.5&pid=13.1&ucfimg=1" alt="img1">
+        </td>
+        <td>Shiro</td>
+        </tr>
+    </table>
+    
+    <button onclick="toggle()">Click</button>
+    <script>
+        function toggle(){
+        var img = document.getElementsByTagName("img");
+        for(var i=0;i<img.length;i++){
+             if (img[i].style.display === "none") {
+            img[i].style.display = "block";
+        } else {
+            img[i].style.display = "none";
+        }
+        }
+    }
+
+    </script>
+
+    
+</body>
+</html>

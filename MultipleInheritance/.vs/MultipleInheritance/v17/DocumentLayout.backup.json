@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MultipleInheritance\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CEFE780-6537-4ABB-8B28-26B633DA3287}|MultipleInheritance\\MultipleInheritance.csproj|C:\\Users\\kanishkac\\Desktop\\Assignments\\MultipleInheritance\\multipleinheritance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CEFE780-6537-4ABB-8B28-26B633DA3287}|MultipleInheritance\\MultipleInheritance.csproj|solutionrelative:multipleinheritance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CEFE780-6537-4ABB-8B28-26B633DA3287}|MultipleInheritance\\MultipleInheritance.csproj|c:\\users\\kanishkac\\desktop\\assignments\\multipleinheritance\\multipleinheritance\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CEFE780-6537-4ABB-8B28-26B633DA3287}|MultipleInheritance\\MultipleInheritance.csproj|solutionrelative:multipleinheritance\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CEFE780-6537-4ABB-8B28-26B633DA3287}|MultipleInheritance\\MultipleInheritance.csproj|c:\\users\\kanishkac\\desktop\\assignments\\multipleinheritance\\multipleinheritance\\ilogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CEFE780-6537-4ABB-8B28-26B633DA3287}|MultipleInheritance\\MultipleInheritance.csproj|solutionrelative:multipleinheritance\\ilogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ILogger.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MultipleInheritance\\MultipleInheritance\\ILogger.cs",
+              "RelativeDocumentMoniker": "MultipleInheritance\\ILogger.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MultipleInheritance\\MultipleInheritance\\ILogger.cs",
+              "RelativeToolTip": "MultipleInheritance\\ILogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T07:51:46.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MultipleInheritance\\MultipleInheritance\\Payment.cs",
+              "RelativeDocumentMoniker": "MultipleInheritance\\Payment.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MultipleInheritance\\MultipleInheritance\\Payment.cs",
+              "RelativeToolTip": "MultipleInheritance\\Payment.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAAAHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T11:57:28.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MultipleInheritance\\MultipleInheritance\\Program.cs",
+              "RelativeDocumentMoniker": "MultipleInheritance\\Program.cs",
+              "ToolTip": "C:\\Users\\kanishkac\\Desktop\\Assignments\\MultipleInheritance\\MultipleInheritance\\Program.cs",
+              "RelativeToolTip": "MultipleInheritance\\Program.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAcwHUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T11:55:29.052Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

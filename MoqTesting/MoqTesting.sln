@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoqTesting", "MoqTesting\MoqTesting.csproj", "{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5C6ACE4-CF00-4152-A1FE-3C7EB17D57AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {76A9B2B5-0ED9-4E64-BBEF-FCA61B21FA61}
+	EndGlobalSection
+EndGlobal

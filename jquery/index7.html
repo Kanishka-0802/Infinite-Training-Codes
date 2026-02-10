@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dropdown Country Example</title>
+  <script src="jquery.js"></script>
+</head>
+<style>
+    #country{
+        margin: 10px;
+        padding: 10px;
+    }
+</style>
+<body>
+
+  <h1>Select a Country</h1>
+
+  <select id="country">
+    <option value="">--Select--</option>
+    <option value="India">India</option>
+    <option value="USA">USA</option>
+    <option value="UK">UK</option>
+    <option value="Canada">Canada</option>
+    <option value="Australia">Australia</option>
+  </select>
+
+  <div id="result" style="margin-top:20px; font-weight:bold;"></div>
+
+  <script>
+    
+      $("#country").change(function(){
+        var sel_country = $("#country").val(); 
+        if(sel_country){
+          $("#result").text("Selected Country: " + sel_country);
+        } else {
+          $("#result").text(""); 
+        }
+      });
+    
+  </script>
+
+</body>
+</html>

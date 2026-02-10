@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>jQuery Child Selector Example</title>
+  <script src="jquery.js"></script>
+  <style>
+    div {
+      margin: 10px;
+      padding: 10px;
+      border: 2px solid gray;
+    }
+    button{
+    margin: 60px;
+    padding: 10px 30px;
+    color:white;
+    background-color: green;
+    border: none;
+    border-radius: 20px;
+   }
+  </style>
+</head>
+<body>
+    <!-- 8. Find all h1 elements that are children of a div element and apply a 
+background to them. -->
+
+  <div>
+    <h1>Hello Everyone!!!!</h1>
+    <p>Welcome to Jquery Session</p>
+  </div>
+
+  <div>
+    <h1>Jquery - powerful Javascript Library</h1>
+  </div>
+
+  <h1>JSON - Javascript Object Notation</h1>
+
+<h1>JQuery : </h1>
+  <p> JQuery is a fast, lightweight, and feature-rich JavaScript library created to simplify 
+    tasks like HTML document manipulation, event handling, animations.</p>
+
+    <button id ="button">Count</button>
+     <p id="Count"></p>
+
+  <script>
+  
+    $("div").find("h1").css("background-color", "lightblue");
+
+
+//     9.  Develop a jquery code to count the following 
+// a.  
+// b. 
+// c. 
+// No of H1 
+// No of Div 
+// No of Paragraphs
+
+    $("#button").click(function(){
+        var div_count = $("div").length;
+        var h1_count = $("h1").length;
+        var p_count =$("p").length;
+          $("#Count").html
+        (
+            "No.of div  tag counts : "+div_count +"<br>"+
+            "No.of h1 tag  counts  : "+h1_count +"<br>"+
+            "No.of p tag counts   : "+p_count
+
+        )
+
+    });
+    
+  </script>
+
+</body>
+</html>
